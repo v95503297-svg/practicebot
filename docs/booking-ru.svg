@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="388" viewBox="0 0 1120 388" font-family="Segoe UI,Arial,sans-serif">
+<title>Перенос встречи</title>
+<rect x="0" y="0" width="1120" height="388" rx="26" fill="#143c38"/>
+<rect x="14" y="14" width="444" height="360" rx="18" fill="#e3efe8"/>
+<circle cx="59" cy="57" r="23" fill="#ffcf8d"/>
+<text x="59" y="65" text-anchor="middle" font-size="22" font-weight="650" fill="#143c38">A</text>
+<text x="98" y="65" text-anchor="start" font-size="23" font-weight="700" fill="#153b37">Анна · Telegram</text>
+<rect x="131" y="105" width="299" height="49" rx="17" fill="#b8edc6"/>
+<text x="280" y="137" text-anchor="middle" font-size="21" font-weight="650" fill="#143c38">Перенести встречу</text>
+<rect x="39" y="174" width="350" height="93" rx="17" fill="#fff"/>
+<text x="59" y="210" text-anchor="start" font-size="23" font-weight="700" fill="#143c38">Новое время</text>
+<text x="59" y="244" text-anchor="start" font-size="22" font-weight="500" fill="#143c38">Чт, 20 мая   ·   13:00</text>
+<rect x="39" y="287" width="391" height="57" rx="12" fill="#166457"/>
+<text x="235" y="324" text-anchor="middle" font-size="22" font-weight="650" fill="white">Подтвердить перенос  →</text>
+<text x="504" y="64" text-anchor="start" font-size="25" font-weight="700" fill="#fff">Google Calendar</text>
+<text x="1070" y="64" text-anchor="end" font-size="22" font-weight="500" fill="#c7e3d9">Май 2027</text>
+<text x="672" y="122" text-anchor="middle" font-size="21" font-weight="650" fill="#d9ede4">Вт, 18</text>
+<text x="831" y="122" text-anchor="middle" font-size="21" font-weight="650" fill="#d9ede4">Ср, 19</text>
+<text x="990" y="122" text-anchor="middle" font-size="21" font-weight="650" fill="#d9ede4">Чт, 20</text>
+<text x="504" y="177" text-anchor="start" font-size="20" font-weight="500" fill="#c7e3d9">10:00</text>
+<rect x="598" y="141" width="148" height="58" rx="10" fill="#23574c"/>
+<text x="672" y="177" text-anchor="middle" font-size="20" font-weight="650" fill="#c2f1d4">Свободно</text>
+<rect x="757" y="141" width="148" height="58" rx="10" fill="#1f4943"/>
+<text x="831" y="177" text-anchor="middle" font-size="20" font-weight="650" fill="#84a79b">—</text>
+<rect x="916" y="141" width="148" height="58" rx="10" fill="#23574c"/>
+<text x="990" y="177" text-anchor="middle" font-size="20" font-weight="650" fill="#c2f1d4">Свободно</text>
+<text x="504" y="247" text-anchor="start" font-size="20" font-weight="500" fill="#c7e3d9">13:00</text>
+<rect x="598" y="211" width="148" height="58" rx="10" fill="#1f4943"/>
+<text x="672" y="247" text-anchor="middle" font-size="20" font-weight="650" fill="#84a79b">—</text>
+<rect x="757" y="211" width="148" height="58" rx="10" fill="#23574c"/>
+<text x="831" y="247" text-anchor="middle" font-size="20" font-weight="650" fill="#c2f1d4">Свободно</text>
+<rect x="916" y="211" width="148" height="58" rx="10" fill="#ffcd88"/>
+<text x="990" y="247" text-anchor="middle" font-size="20" font-weight="650" fill="#143c38">Выбрано</text>
+<text x="504" y="317" text-anchor="start" font-size="20" font-weight="500" fill="#c7e3d9">16:00</text>
+<rect x="598" y="281" width="148" height="58" rx="10" fill="#23574c"/>
+<text x="672" y="317" text-anchor="middle" font-size="20" font-weight="650" fill="#c2f1d4">Свободно</text>
+<rect x="757" y="281" width="148" height="58" rx="10" fill="#b5f0ce"/>
+<text x="831" y="317" text-anchor="middle" font-size="20" font-weight="650" fill="#143c38">Анна</text>
+<rect x="916" y="281" width="148" height="58" rx="10" fill="#1f4943"/>
+<text x="990" y="317" text-anchor="middle" font-size="20" font-weight="650" fill="#84a79b">—</text>
+</svg>

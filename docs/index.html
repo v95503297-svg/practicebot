@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Try a booking, move it and cancel it. A self-contained demo of PracticeBot, a Telegram scheduler connected to Google Calendar.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>PracticeBot · Booking demo</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./main.css">
+  <script src="./demo.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="./mark.svg" alt="" width="38" height="38">PracticeBot</div>
+    <nav>
+      <a id="lang-en" href="#en" lang="en">EN</a><a id="lang-ru" href="#ru" lang="ru">RU</a>
+      <a id="code" href="https://github.com/v95503297-svg/practicebot">GitHub ↗</a>
+    </nav>
+  </header>
+  <main>
+    <section class="lead">
+      <div>
+        <h1 id="headline">Try booking a session</h1>
+        <p id="dek">This demo uses a fictional schedule. No messages are sent.</p>
+      </div>
+      <button id="reset" type="button"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v6h6"/><path d="M3 10a9 9 0 1 1 1.3 7"/></svg><span id="restart">Start over</span></button>
+    </section>
+    <noscript>Turn on JavaScript to try the demo. Для демо нужен JavaScript.</noscript>
+    <div class="panels">
+      <section class="chat" aria-labelledby="client">
+        <div class="paneltop">
+          <div class="avatar" aria-hidden="true">A</div>
+          <div><small id="client"></small><h2 id="botname"></h2></div>
+          <span id="progress"></span>
+        </div>
+        <div class="thread">
+          <div class="request" id="request"></div>
+          <div class="message" id="message" tabindex="-1" role="status" aria-atomic="true"></div>
+          <div id="choices"></div>
+        </div>
+      </section>
+      <section class="calendar" aria-labelledby="professional">
+        <div class="paneltop">
+          <div><small id="professional"></small><h2 id="month"></h2></div>
+          <span class="tz">UTC+3</span>
+        </div>
+        <div id="grid"></div>
+        <div class="legend" id="legend"></div>
+        <div id="insight" aria-live="polite"></div>
+      </section>
+    </div>
+    <aside><p id="note"></p><a class="btn download" id="guide" href="https://github.com/v95503297-svg/practicebot#quick-start">Set up your bot ↗</a></aside>
+  </main>
+  <footer>
+    <a id="author" href="https://t.me/HelpMeGreyWolff"></a>
+    <a id="support" href="https://web.tribute.tg/d/XWM">Support PracticeBot ↗</a>
+  </footer>
+</body>
+</html>

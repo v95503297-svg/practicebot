@@ -1,0 +1,41 @@
+services:
+  bot:
+    build: .
+    user: "${BOT_UID:-10001}:${BOT_GID:-10001}"
+    restart: unless-stopped
+    init: true
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]
+    stop_grace_period: 30s
+    tmpfs:
+      - /tmp
+    volumes:
+      - type: bind
+        source: ./practice.toml
+        target: /app/practice.toml
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./secrets
+        target: /app/secrets
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./data
+        target: /app/data
+        bind:
+          create_host_path: false
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    healthcheck:
+      test: ["CMD", "python", "-m", "appointment_bot.health", "check-file", "/app/data/health.json", "--max-age", "600"]
+      interval: 60s
+      timeout: 10s
+      retries: 3
+      start_period: 90s

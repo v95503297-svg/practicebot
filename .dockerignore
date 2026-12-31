@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!requirements.txt
+!constraints.txt
+!appointment_bot/
+!appointment_bot/**/
+!appointment_bot/*.py
+!appointment_bot/**/*.py
+!appointment_bot/migrations/script.py.mako
+**/__pycache__/
