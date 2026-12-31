@@ -1,6 +1,8 @@
 # Практика · Бот для записи клиентов в Telegram
 
-**[Попробовать в браузере](https://v95503297-svg.github.io/practicebot/#ru)**　·　[Скачать ZIP](https://github.com/v95503297-svg/practicebot/archive/refs/tags/v0.1.0.zip)　·　[Как установить](SETUP.ru.md)　·　[English](README.md)
+**[Скачать русскую версию](https://github.com/v95503297-svg/practicebot/archive/refs/tags/v0.2.0.zip)**　·　[Попробовать в браузере](https://v95503297-svg.github.io/practicebot/#ru)　·　[Как установить](SETUP.ru.md)
+
+**[Download English ZIP](https://github.com/v95503297-svg/practicebot/releases/download/v0.2.0/PracticeBot-0.2.0-en.zip)**　·　[English demo](https://v95503297-svg.github.io/practicebot/#en)　·　[About PracticeBot](README.md)
 
 Клиент хочет перенести встречу со среды на четверг. Он выбирает новое время в Telegram. Пока клиент решает, прежняя запись остаётся за ним. После подтверждения бот переносит встречу в Google Календаре и освобождает среду.
 
@@ -18,9 +20,11 @@
 
 ## Первый запуск
 
-**Интерфейс Telegram на русском.** Демо и инструкции доступны на русском и английском. Для работы нужны Python 3.13, собственный бот Telegram, отдельный Google Календарь и компьютер или сервер, который остаётся онлайн.
+**Выберите язык перед установкой.** В каждом архиве свой язык меню, уведомлений и инструментов специалиста. В исходном коде на GitHub бот работает на русском. В [английской версии](https://github.com/v95503297-svg/practicebot/releases/download/v0.2.0/PracticeBot-0.2.0-en.zip) свободные окна по умолчанию называются `Available`, часовой пояс — UTC. Для новой установки используйте отдельную папку, нового бота и пустой календарь. У версий различаются названия событий, поэтому оставьте существующий календарь и базу в исходной версии.
 
-- **С Codex.** [Скачайте архив](https://github.com/v95503297-svg/practicebot/archive/refs/tags/v0.1.0.zip), распакуйте в новую папку и откройте её в Codex. В [00-START.txt](00-START.txt) есть готовая просьба о настройке. Ключи вводите только в локальные файлы самостоятельно.
+Для работы нужны Python 3.13, собственный бот Telegram, отдельный Google Календарь и компьютер или сервер, который остаётся онлайн.
+
+- **С Codex.** [Скачайте архив](https://github.com/v95503297-svg/practicebot/archive/refs/tags/v0.2.0.zip), распакуйте в новую папку и откройте её в Codex. В [00-START.txt](https://github.com/v95503297-svg/practicebot/blob/v0.2.0/00-START.txt) есть готовая просьба о настройке. Ключи вводите только в локальные файлы самостоятельно.
 - **Самостоятельно.** Следуйте [пошаговой инструкции](SETUP.ru.md) для Windows, macOS или Linux. Для Linux также есть вариант с Docker Compose.
 
 Чтобы сначала посмотреть свой профиль, откройте терминал в папке с `prepare.py`. В Windows используйте `py -3.13`, в macOS и Linux — `python3.13`.

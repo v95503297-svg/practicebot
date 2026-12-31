@@ -1,0 +1,24 @@
+# These fields will be shown to your clients. Keep credentials and client data out.
+# Choose your time zone and the exact title for open calendar events before launch.
+name = ""
+telegram = ""      # Your personal Telegram username, not the bot's name
+channel = ""       # Optional public channel
+timezone = "Etc/UTC"
+slot_title = "Available"
+
+# Include the currency and duration unit. The actual length comes from the event.
+fee = ""
+duration = ""
+format = """
+"""
+cancellation = """
+"""
+about = """
+"""
+education = """
+"""
+first_meeting = """
+You can write down any questions you would like to discuss before our first session.
+
+For an online appointment, check your camera and sound in advance. Find the meeting link under “My profile” → “My settings” → “Video session”. If the link is missing, please use “Contact” to reach me.
+"""

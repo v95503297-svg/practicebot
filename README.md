@@ -1,6 +1,8 @@
 # PracticeBot · Telegram Appointment Scheduler
 
-**[Попробовать по-русски](https://v95503297-svg.github.io/practicebot/#ru)**　·　[Русская инструкция](README.ru.md)　·　[Try the demo](https://v95503297-svg.github.io/practicebot/#en)　·　[Download ZIP](https://github.com/v95503297-svg/practicebot/archive/refs/tags/v0.1.0.zip)
+**[Download English ZIP](https://github.com/v95503297-svg/practicebot/releases/download/v0.2.0/PracticeBot-0.2.0-en.zip)**　·　[Try the demo](https://v95503297-svg.github.io/practicebot/#en)　·　[Installation](SETUP.md)
+
+**[Скачать русскую версию](https://github.com/v95503297-svg/practicebot/archive/refs/tags/v0.2.0.zip)**　·　[Демо на русском](https://v95503297-svg.github.io/practicebot/#ru)　·　[О проекте](README.ru.md)
 
 A client needs to move Wednesday’s appointment to Thursday. They choose a new time in Telegram. Their Wednesday appointment stays on the calendar until they confirm the change. Then PracticeBot moves the meeting in Google Calendar and makes Wednesday available again.
 
@@ -10,7 +12,7 @@ A client needs to move Wednesday’s appointment to Thursday. They choose a new 
 
 ## How it works
 
-1. **Mark your availability.** Create one event per opening in a dedicated Google calendar. The default title is `Свободно`. You can change it in your profile. Gaps between appointments stay private.
+1. **Mark your availability.** Create one event per opening in a dedicated Google calendar. The English edition looks for `Available` by default. You can change the title in your profile. Gaps between appointments stay private.
 2. **Let clients pick a time.** PracticeBot checks availability again when a client confirms. If nothing fits, they can join the waitlist. Notifications leave the decision to book with the client.
 3. **Keep the appointment up to date.** Clients can choose a time zone, set reminders and manage upcoming visits. Recurring appointments become available after the first completed session.
 
@@ -18,9 +20,11 @@ Each installation is for one practitioner. The default wording is for a psycholo
 
 ## Quick start
 
-**The Telegram interface is in Russian.** The demo and setup guides are in English and Russian. To run the bot you need Python 3.13, your own Telegram bot, a separate Google calendar and a computer or server that stays online.
+**Choose the language before installing.** The [English ZIP](https://github.com/v95503297-svg/practicebot/releases/download/v0.2.0/PracticeBot-0.2.0-en.zip) includes English client menus, reminders, practitioner tools and setup. The [Russian ZIP](https://github.com/v95503297-svg/practicebot/archive/refs/tags/v0.2.0.zip) and the repository source use Russian. Each installation uses one language. Start with a fresh folder, your own Telegram bot and a separate Google calendar. The editions use different calendar titles, so keep existing calendars and databases with their original edition.
 
-- **Guided setup with Codex.** [Download](https://github.com/v95503297-svg/practicebot/archive/refs/tags/v0.1.0.zip) and extract the ZIP. Open the folder containing `AGENTS.md` in Codex and paste the request below. Fill in all credentials locally yourself.
+You need Python 3.13 and a computer or server that stays online. You can also [build the English edition from source](https://github.com/v95503297-svg/practicebot/tree/v0.2.0/localization).
+
+- **Guided setup with Codex.** Extract the English ZIP. Open the folder containing `AGENTS.md` in Codex and paste the request below. Fill in all credentials locally yourself.
 - **Manual setup.** Follow the [installation guide](SETUP.md) for Windows, macOS or Linux. It also covers Docker Compose on Linux.
 
 > Read AGENTS.md and SETUP.md. Help me set up my own PracticeBot installation, one question at a time. Start with my public profile and show me the offline preview. I will enter credentials locally. Ask me before making any online checks or starting the bot.

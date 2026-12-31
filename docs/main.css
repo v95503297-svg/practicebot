@@ -65,6 +65,8 @@ h2 { font-size:20px; letter-spacing:-.03em; line-height:1.4 }
 .legend span:nth-child(3)::before { background:var(--mint) }
 #insight { margin-top:auto; padding-top:15px; border-top:1px solid #38605a; color:#d9ede4; font-size:15px; line-height:1.43 }
 aside { padding:23px 0; font-size:15px }
+aside p { margin:0 0 8px }
+#guide { font-weight:600 }
 .btn { text-decoration:none; font-weight:650; border-radius:12px; background:var(--ink); color:white; padding:13px 20px; flex-shrink:0 }
 .btn:hover { background:#23574c }
 footer { padding:19px 0; border-top:1px solid var(--line); font-size:14px; flex-wrap:wrap; color:var(--muted) }

@@ -12,6 +12,8 @@ practice.toml
 *.pem
 *.key
 *.json
+!localization/en.json
+!localization/sources.json
 *.conf
 *token*.txt
 *.log

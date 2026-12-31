@@ -1,6 +1,6 @@
 PracticeBot · Практика
 
-For English installation steps, see SETUP.md. The bot interface is in Russian.
+This folder contains the Russian edition. For an English bot, download the English ZIP from README.md and follow SETUP.md in that folder.
 
 1. Распакуйте весь архив в новую личную папку на компьютере.
 2. Откройте в Codex папку, в которой лежат AGENTS.md и prepare.py.

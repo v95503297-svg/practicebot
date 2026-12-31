@@ -166,10 +166,12 @@ function render() {
   id('professional').textContent = t('Practitioner · Google Calendar','Специалист · Google Календарь');
   id('month').textContent = t('May 2027','Май 2027');
   id('restart').textContent = t('Start over','Сначала');
-  id('guide').textContent = t('Set up your bot ↗','Настроить своего бота ↗');
+  id('guide').textContent = t('Setup guide ↗','Как настроить бота ↗');
   id('guide').href = repo + '/blob/main/' + (ru ? 'SETUP.ru.md' : 'SETUP.md');
-  id('note').textContent = t('This is a simplified walkthrough. The real bot speaks Russian and runs on your computer or server with your own Telegram bot and calendar.',
-    'Это упрощённая демонстрация. Сам бот работает на русском языке на вашем компьютере или сервере. Вы подключаете своего бота Telegram и отдельный календарь.');
+  id('note').textContent = t('This demo uses a fictional calendar. Download the English edition to run PracticeBot on your computer or server with your own Telegram bot and Google calendar.',
+    'В демо используется вымышленный календарь. Скачайте русскую версию для своего компьютера или сервера и подключите собственного бота Telegram и отдельный Google Календарь.');
+  id('download').textContent = t('Download English ZIP','Скачать ZIP на русском');
+  id('download').href = repo + (ru ? '/archive/refs/tags/v0.2.0.zip' : '/releases/download/v0.2.0/PracticeBot-0.2.0-en.zip');
   id('support').textContent = t('♡  Support PracticeBot ↗','♡  Поддержать «Практику» ↗');
   id('author').textContent = t('Vitaliy Volkov · Telegram','Виталий Волков · Telegram');
   renderChat();

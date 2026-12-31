@@ -2,7 +2,9 @@
 
 [Overview](README.md) · [По-русски](SETUP.ru.md) · [Try the demo](https://v95503297-svg.github.io/practicebot/#en)
 
-Use a new Telegram bot, a separate private Google calendar and a new local folder. The bot speaks Russian. A single installation serves one practitioner. Read the [use terms](LICENSE.md) and [data handling notes](SECURITY.md) before inviting anyone.
+Start with the [English ZIP](https://github.com/v95503297-svg/practicebot/releases/download/v0.2.0/PracticeBot-0.2.0-en.zip). GitHub’s **Code → Download ZIP** contains the Russian bot and the English build tools. The English edition has `slot_title = "Available"` in `practice.example.toml`. Some developer comments and diagnostic logs are in Russian.
+
+Use a new Telegram bot, a separate private Google calendar and a new local folder. A single installation serves one practitioner. Keep existing data with the original language edition. Read the [use terms](LICENSE.md) and [data handling notes](SECURITY.md) before inviting anyone.
 
 ## 1. Preview your profile offline
 
@@ -32,7 +34,7 @@ Edit `practice.toml` in a text editor and keep the quotes. Run `python -X utf8 p
 | --- | --- |
 | `name`, `telegram` | Your public name and personal Telegram username. Clients can use this contact. The bot has its own username. |
 | `channel` | Optional Telegram channel username |
-| `timezone`, `slot_title` | A time zone such as `Europe/Moscow` and the exact event title for available times, initially `Свободно` |
+| `timezone`, `slot_title` | Change `Etc/UTC` to your calendar’s time zone, e.g. `Europe/London`. The default title for an opening is `Available`. |
 | `about`, `education` | Optional plain text |
 | `fee`, `duration`, `format`, `cancellation` | Your terms, including currency and time units. Actual durations come from calendar events. |
 | `first_meeting` | A message sent after the first booking. Keep private meeting links out of it. |
@@ -44,10 +46,10 @@ Profile text does not change the scheduling rules. The bot does not collect paym
 ```sh
 python -m pip install -r requirements-dev.txt
 python -m pip check
-python -X utf8 -m pytest -q tests/test_practice_setup.py tests/test_therapist_profile.py tests/test_preflight.py
+python -X utf8 -m pytest -q
 ```
 
-For the full test suite, run `python -X utf8 -m pytest -q`. It uses temporary databases, fake accounts and simulated API responses. Runtime-only installations use `requirements.txt` with `constraints.txt` alongside it.
+The English ZIP includes offline tests for setup, menus and booking flows. They use temporary databases, fake accounts and simulated API responses. The complete source test suite is in the repository. Runtime-only installations use `requirements.txt` with `constraints.txt` alongside it.
 
 ## 3. Connect your own Telegram bot
 
@@ -56,7 +58,7 @@ For the full test suite, run `python -X utf8 -m pytest -q`. It uses temporary da
 3. Open your new bot in a private chat and press **Start**. It will not reply until you start the program.
 4. In `secrets/access.toml`, set `admin_id` to your **personal numeric Telegram ID** without quotes. This account gets administrative rights and notifications. The number in the bot token belongs to the bot.
 
-If you need your ID, run `python -X utf8 prepare.py owner` yourself in an interactive terminal while the new bot is stopped and before a database exists. Type `ДА` when prompted. Check the bot name and send it the generated challenge in a private chat. Press Enter in the terminal. The helper reads [pending updates](https://core.telegram.org/bots/api#getupdates) once. It shows the ID only for a unique match. You must enter it into `admin_id` yourself.
+If you need your ID, run `python -X utf8 prepare.py owner` yourself in an interactive terminal while the new bot is stopped and before a database exists. Type `YES` when prompted. Check the bot name and send it the generated challenge in a private chat. Press Enter in the terminal. The helper reads [pending updates](https://core.telegram.org/bots/api#getupdates) once. It shows the ID only for a unique match. You must enter it into `admin_id` yourself.
 
 ## 4. Connect Google Calendar
 
@@ -79,11 +81,11 @@ python -X utf8 -m appointment_bot.preflight --online
 
 The online check calls [Telegram getMe](https://core.telegram.org/bots/api#getme) and requests only the [calendar access role](https://developers.google.com/workspace/calendar/api/v3/reference/events/list#response). Neither check books meetings or sends client messages.
 
-For a trial, create two ordinary timed events of equal length in your new calendar a few days ahead. Use the exact `slot_title`, initially `Свободно`. Avoid guests, overlapping appointments and all-day events. One event corresponds to one available session. Empty gaps alone never appear in the bot.
+For a trial, create two ordinary timed events of equal length in your new calendar a few days ahead. Use the exact `slot_title`, initially `Available`. Avoid guests, overlapping appointments and all-day events. One event corresponds to one available session. Empty gaps alone never appear in the bot.
 
 1. Start exactly one instance with `python -X utf8 -m appointment_bot.main`. It creates a database and starts polling. Keep the terminal open. To stop, press Ctrl+C and wait for shutdown.
 2. Send `/start` from the administrator account and check the profile, time zone and menu. Use a separate test account to try the client flow. Use a fictional name and test events only.
-3. Select **Записаться** (book) → **Обычная запись** (single appointment). Pick a day and time and confirm. Check **Мои записи** (my bookings) and the calendar. Move the appointment to the second event, then cancel and check that the time is available again.
+3. Select **Book a session** → **Single appointment**. Pick a day and time and confirm. Check **My appointments** and the calendar. Move the appointment to the second event, then cancel and check that the time is available again.
 
 By default, booking covers 31 days including today, with at least 14 hours’ notice. Clients can hold one future appointment until their first completed meeting, then up to four. Recurring bookings unlock after that meeting. A client can make up to six bookings and reschedules combined per hour.
 

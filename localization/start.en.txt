@@ -1,0 +1,12 @@
+PracticeBot · English edition
+
+Start with README.md and SETUP.md. For a guided setup, open this folder in
+Codex and paste the request in README.md. To explore without credentials,
+open docs/index.html in a browser and choose English.
+
+Use a new Telegram bot and a separate, empty Google calendar. Set your own
+time zone in practice.toml. By default, open slots are named Available.
+Never publish your configured folder or enter credentials in chat.
+
+You may use this for your own practice, including paid consultations.
+See LICENSE.md for the conditions and SECURITY.md for data handling.
